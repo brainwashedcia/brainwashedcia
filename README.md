@@ -17,3 +17,4 @@
 
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ${\color{#a4e7de} zzz \space this \space is \space the \space extnd \space one \space you \space can \space go \space check \space tigergomeow \space to \space se e \space the \space kon g \space one {}}$
+I GOT BANNED IN DISCORD BTW
