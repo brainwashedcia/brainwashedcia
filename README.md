@@ -18,3 +18,7 @@
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ${\color{#a4e7de} zzz \space this \space is \space the \space extnd \space one \space you \space can \space go \space check \space tigergomeow \space to \space se e \space the \space kon g \space one {}}$
 I GOT BANNED IN DISCORD BTW
+
+
+bro im liyerally the ceo of lenncade (william lennox x cade yeager in transformers the last knight) 
+![IMG_1426](https://github.com/user-attachments/assets/296d8a98-ae46-46f5-b899-f201378107fe) (creds to the one who made it)
